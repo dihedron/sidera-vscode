@@ -15,7 +15,8 @@ jobs:
           go-version: stable
           cache: false
       # the newest sidera: the extension is a thin layer over its language server
-      - run: go install github.com/dihedron/sidera/cmd/sidera@main
+      # (from GitHub: the Go proxy may be half an hour behind)
+      - run: GONOPROXY=github.com/dihedron go install github.com/dihedron/sidera/cmd/sidera@main
       - run: npm ci --ignore-scripts
       - run: npm audit
       - run: SIDERA="$(go env GOPATH)/bin/sidera" xvfb-run -a npm test
