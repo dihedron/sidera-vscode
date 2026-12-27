@@ -1,0 +1,6 @@
+{
+  "name": "Starlark",
+  "scopeName": "source.sidera",
+  "comment": "Starlark is a part of Python as text goes: VS Code has the grammar of Python",
+  "patterns": [{ "include": "source.python" }]
+}

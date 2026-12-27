@@ -1,0 +1,22 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: stable
+          cache: false
+      # the newest sidera: the extension is a thin layer over its language server
+      - run: go install github.com/dihedron/sidera/cmd/sidera@main
+      - run: npm ci --ignore-scripts
+      - run: npm audit
+      - run: SIDERA="$(go env GOPATH)/bin/sidera" xvfb-run -a npm test
+      - run: npm run package
