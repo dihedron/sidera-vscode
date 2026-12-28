@@ -2,7 +2,7 @@
   "name": "sidera",
   "displayName": "sidera",
   "description": "Courses of sidera in VS Code: documentation, completion, diagnostics and navigation, from sidera's own language server",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "dihedron",
   "license": "AGPL-3.0-only",
   "repository": {
@@ -48,7 +48,11 @@
         "extensions": [
           ".star"
         ],
-        "configuration": "./language-configuration.json"
+        "configuration": "./language-configuration.json",
+        "icon": {
+          "light": "./icons/light.svg",
+          "dark": "./icons/dark.svg"
+        }
       }
     ],
     "grammars": [
