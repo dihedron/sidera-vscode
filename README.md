@@ -1,3 +1,5 @@
+<p align="center"><img src="icon.png" width="96" height="96" alt="sidera: a white four-pointed star with an S cut out of it, in a starry sky"></p>
+
 # sidera for VS Code
 
 Courses of [sidera](https://github.com/dihedron/sidera) in VS Code: the documentation of every function and operation as you point at it, completion with the arguments that a call takes, go to definition and references, also in modules from Git, and the findings of `sidera course preflight` as you type.
