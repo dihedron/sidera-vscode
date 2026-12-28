@@ -11,7 +11,7 @@ The extension colours the files and starts `sidera lsp`, which knows the rest. I
 It needs a sidera with the command `lsp`, which is any release after 0.18.0. The extension is not on the marketplace: download the `.vsix` file of the [newest release](https://github.com/dihedron/sidera-vscode/releases/latest), then:
 
 ```bash
-code --install-extension sidera-0.1.1.vsix
+code --install-extension sidera-0.1.2.vsix
 ```
 
 An update is installed in the same way. Another extension for `.star` files, such as `didericis.starlark`, may keep the icon and the colours of this one from showing: disable it in the workspace.
